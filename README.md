@@ -20,6 +20,29 @@ npm install
 npm start
 ```
 
+## Docker Deploy
+
+1. Make sure `.env` exists with your `DISCORD_TOKEN`.
+2. Build and start:
+
+```bash
+docker compose up -d --build
+```
+
+3. View logs:
+
+```bash
+docker compose logs -f
+```
+
+4. Stop:
+
+```bash
+docker compose down
+```
+
+The compose setup mounts `./data` into the container so player balances persist across restarts.
+
 ## Gameplay
 
 - Use `!initial` to claim your starting balance.

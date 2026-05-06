@@ -1,0 +1,9 @@
+services:
+  pte-smokey:
+    build: .
+    container_name: pte-smokey
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
